@@ -1,4 +1,4 @@
-# Aduna
+# Aduna Global
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Aduna is the Ericsson-led network API joint venture — a 50:50 company owned ha
 
 **Areas:** Telecommunications · Sweden · Network APIs · CAMARA · Open Gateway · API Aggregator · Identity Verification · SIM Swap · Number Verification · Fraud Prevention · Quality on Demand · Device Location
 
-## Aduna on APIs.io
+## Aduna Global on APIs.io
 
-Everything profiled for Aduna is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aduna/](https://apis.io/providers/aduna/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Aduna Global is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aduna/](https://apis.io/providers/aduna/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (3)
 
@@ -86,15 +86,15 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aduna Authentication](https://apis.io/security/aduna/aduna-authentication/)
-- [Aduna Domain Security](https://apis.io/security/aduna/aduna-domain-security/)
-- [Aduna Vulnerability Disclosure](https://apis.io/security/aduna/aduna-vulnerability-disclosure/)
+- [Aduna Global Authentication](https://apis.io/security/aduna/aduna-authentication/)
+- [Aduna Global Domain Security](https://apis.io/security/aduna/aduna-domain-security/)
+- [Aduna Global Vulnerability Disclosure](https://apis.io/security/aduna/aduna-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Aduna Scopes](https://apis.io/scopes/aduna/aduna-scopes/)
+- [Aduna Global Scopes](https://apis.io/scopes/aduna/aduna-scopes/)
 
 ## Where to find this API
 
@@ -111,18 +111,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 32.3** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
+| Discoverability | 70.5 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 33.3 |
+| Operational transparency | 36.8 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 42.6 |
+| Access clarity | 27.6 |
 
-**Agent readiness 11.3** — agent-aware
+**Agent readiness 11.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -147,10 +147,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 45.0** — Telecommunications
 
@@ -160,7 +156,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aduna: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aduna Global: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
